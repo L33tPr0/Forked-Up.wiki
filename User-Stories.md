@@ -1,4 +1,4 @@
-# User Stories
+# User Functionality
 
 ### Signup/Login
 As a user, I want to have the choice of creating an account or signing in with an existing account to access the application.
@@ -11,6 +11,8 @@ As a user, I want to have the choice of creating an account or signing in with a
 As a user, I want to have the option of neither creating an account nor signing in with an existing account to access the application.
 - On the landing page, the user will see a hyperlink under the log in and sign up buttons that reads "Log In as Demo User".
     - Clicking the hyperlink will log in the user as a demo user and take them to the main page of the site.
+
+# Inventory Management
 
 ### View inventory.
 As a user, I'd like to be able to see all the ingredients in the restaurant's inventory.
