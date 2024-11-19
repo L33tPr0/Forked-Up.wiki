@@ -27,4 +27,4 @@
 
 ### Automated Vendor Ordering (Bonus)
 
-### Pinterest Publishing (Bonus)
+### Pinterest Menu Publishing (Bonus)
