@@ -12,7 +12,7 @@ As a user, I want to have the option of neither creating an account nor signing 
 - On the landing page, the user will see a hyperlink under the log in and sign up buttons that reads "Log In as Demo User".
     - Clicking the hyperlink will log in the user as a demo user and take them to the main page of the site.
 
-### View all the ingredients in the restaurant's inventory.
+### View inventory.
 As a user, I'd like to be able to see all the ingredient's in my restaurant's inventory.
 - On the main page of the site, the user will be presented with a list of kitchen staples (butter, flour, eggs, salt, sugar) and various buttons that alter its presentation.
 
