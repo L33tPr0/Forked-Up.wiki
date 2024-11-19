@@ -32,3 +32,27 @@ As a user, I want to be able to edit an existing entry in the restaurant's inven
 As a user, I want to be able to delete unwanted ingredients from the restaurant's inventory.
 -  On the main page of the site, the user will see a trash button associated with each inventory entry.
    - Clicking this button will first display a confirmation message, then if accepted, will delete the entry from the restaurant's inventory.
+
+# Menu Management.
+
+### View Menu
+As a user, I want to be able to see the menu belonging to each restaurant I own.
+-  On the menus page of the site, the user will be displayed with each menu that belongs to each restaurant.
+    - Clicking a given menu will take the user to the menu items page associated with that menu.
+
+### Add to a menu
+As a user, I want to be able to add a menu item to a menu that belongs to a restaurant I own.
+-  On the menu item's page of the site, the user will have the option to create a menu item if that menu belongs to a restaurant they own and add it to the list of menu items.
+    - Clicking the "Add an item" button will display a form that the user can add any number of ingredients to.
+    - Once the user is satisfied with the mass of ingredients, they can add it to the menu as a menu item.
+
+### Edit a menu
+As a user, I want to be able to edit a specific item on a menu that belongs to a restaurant I own.
+- On the menu item's page of the site, the user will have an edit button displayed for a menu entry if that menu entry is associated with a menu that belongs to a restaurant they own.
+    - Clicking the edit button will create a pre-populated form of all the various ingredients that make up the menu item.
+    - Each ingredient in the menu item will additionally have a save button rendered after any edit to the item is made.
+
+### Delete from a menu
+As a user, I want to be able to delete a specific item on a menu that belongs to a restaurant I own.
+- On the menu item's page of the site, the user will have a trash button displayed for a menu entry if that menu entry is associated with a menu that belongs to a restaurant they own.
+   - Clicking the trash button will first render a confirmation message, then if confirmation was given, the menu item and its associated ingredients, will be deleted from the menu.
